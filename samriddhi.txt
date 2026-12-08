@@ -1,1 +1,3 @@
 Samriddi Jain
+Enrollment Number: BTAI25O118
+Today i learned how to use git and git hub and about python libraries numpy and pandas
